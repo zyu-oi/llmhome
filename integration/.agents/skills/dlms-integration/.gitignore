@@ -1,0 +1,6 @@
+config/database.env
+config/database_test.env
+config/api_test.env
+config/redis_test.env
+output/*.sql
+check/output/

@@ -1,0 +1,16 @@
+{
+  "KAIFA": [
+    {
+      "script": "kaifa.py",
+      "description": "KAIFA legacy Object Model1 parser",
+      "required_env": ["INPUT_EXCEL", "OUTPUT_SQL", "PTL_TYPE"],
+      "standard_mapping_source": "config/database.env"
+    },
+    {
+      "script": "kaifa_leopard.py",
+      "description": "KAIFA Leopard / IDIS DLMS Object Model parser",
+      "required_env": ["INPUT_EXCEL", "OUTPUT_SQL", "PTL_TYPE"],
+      "standard_mapping_source": "config/database.env"
+    }
+  ]
+}
